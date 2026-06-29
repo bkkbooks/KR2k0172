@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR2k0172/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2k0172/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 豫章記
+  identifiers:
+    krp: KR2k0172
+  tags:
+    kr-categories: KR2k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0172.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2k0172_001-CHANT.yaml, hash: 'sha256:74326bac75e98152460fed7f35e498731413abeab57996cc0f0cea03354d2e76'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2k0172_001-CHANT.markers.yaml, hash: 'sha256:8ecce6f1c18d5f04409e471077287f1ad72d6a7f23272818c21e67498dc67b14'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR2k0172_CHANT_001-1a.1-h, span: [body, 0, 81]}
+  label: 豫辛記
+  type: section
+  level: 1
+hash: sha256:b9f519c13963e0f85fa9b323f5b180357835ba8ea15e426ac383641434a390b0

@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR2k0172/v1
+canonical_location: https://kanripo.org/bkk/KR2k0172/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 豫章記
+  identifiers:
+    krp: KR2k0172
+  tags:
+    kr-categories: KR2k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0172.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR2k0172_001.yaml
+    hash: sha256:74326bac75e98152460fed7f35e498731413abeab57996cc0f0cea03354d2e76
+  markers:
+  - seq: 1
+    role: markers
+    filename: assets/KR2k0172_001.markers.yaml
+    hash: sha256:4fde34a30306c3a66b4aa02e5bc760ad24b222dd0f2dd38164ae5eff4b237dce
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2k0172_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 81
+  label: 豫辛記
+  type: section
+  level: 1
+hash: sha256:52c6338ef0b5d3174a19731ad3c5101abde05e4bc1e362ced05c786d8774590a

@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2k0172/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 豫辛記望秦縣有一石室入室十餘里有水廣十數步清淺遊者伐竹為筏以過水幽邃無極莫能究源出好鍾乳松陽門內有大梓樹大四十五圍舉樹盡枯死永嘉中一旦忽更榮茂大興中元皇帝果繼大業
+  hash: sha256:3b4453d8ce0d85fef459ef42e87899f56368c3a85ad04e30e961a5f40f644f6e
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2k0172_CHANT_001-1a.1-h}
+metadata:
+  title: 豫章記
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0172.xml
+hash: sha256:74326bac75e98152460fed7f35e498731413abeab57996cc0f0cea03354d2e76
