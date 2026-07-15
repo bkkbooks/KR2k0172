@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2k0172/v1
 canonical_location: https://kanripo.org/bkk/KR2k0172/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 豫章記
   identifiers:
@@ -36,4 +36,4 @@ table_of_contents:
   label: 豫辛記
   type: section
   level: 1
-hash: sha256:52c6338ef0b5d3174a19731ad3c5101abde05e4bc1e362ced05c786d8774590a
+hash: sha256:64a45c61f4ed3a2b720ace97a19e4a25c0d30eb37f5cf5f8dc6cc3b3d0af3493
